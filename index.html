@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Healthcare Hero Section</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    color: #111;
+}
+
+/* Container */
+.container {
+    width: 85%;
+    margin: auto;
+}
+
+/* Navbar */
+.navbar {
+    padding: 20px 0;
+    background: #fff;
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #111;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 0 40px 0;
+    background: #f8f8f8;
+}
+
+.hero h1 {
+    font-size: 64px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #f37021; /* orange */
+}
+
+.hero p {
+    margin-top: 25px;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    color: #555;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Hero Image */
+.hero-image img {
+    width: 100%;
+    display: block;
+}
+/* Shared */
+.center {
+    text-align: center;
+}
+
+section {
+    padding: 10px 0 20px 0;
+}
+
+h2 {
+    font-size: 48px;
+    font-family: Georgia, serif;
+    margin-bottom: 20px;
+}
+
+p {
+    max-width: 700px;
+    margin: auto;
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ========================= */
+/* Improving Section */
+/* ========================= */
+
+.improving {
+    background: #f4f4f4;
+}
+
+.btn-group {
+    margin: 30px 0 60px;
+}
+
+.btn {
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    margin: 0 10px;
+    display: inline-block;
+}
+
+.btn.dark {
+    background: #111;
+    color: #fff;
+}
+
+.btn.light {
+    border: 1px solid #111;
+    color: #111;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.stat h3 {
+    font-size: 28px;
+}
+
+.stat span {
+    color: #666;
+}
+
+.divider {
+    width: 1px;
+    height: 50px;
+    background: #f37021;
+}
+
+/* ========================= */
+/* Impact Section */
+/* ========================= */
+
+.impact {
+    background: linear-gradient(135deg, #220046, #0c0024);
+    color: white;
+}
+
+.impact .subtitle {
+    color: #f4b400;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.impact h2 {
+    color: white;
+}
+
+.impact p {
+    color: #ddd;
+}
+
+.video-box {
+    margin-top: 40px;
+    position: relative;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.video-box img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,0,0,0.6);
+    color: white;
+    font-size: 32px;
+    padding: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* ========================= */
+/* Footer */
+/* ========================= */
+
+.footer {
+    background: #f4f4f4;
+    padding: 80px 0 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.footer h4 {
+    margin-bottom: 15px;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 14px;
+    color: #777;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .stats {
+        flex-direction: column;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    h2 {
+        font-size: 32px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+}
+</style>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <div class="logo"><img src="vituity-logo-rgb-v20.svg" alt=""></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Healthcare Services</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Who We Are</a></li>
+                    <li><a href="#">Healthcare Insights</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>
+                Transforming healthcare <br>
+                <span>to improve lives</span>
+            </h1>
+            <p>
+                As a national physician-led partnership we connect the people,
+                tools, and frontline leadership to close the gaps in healthcare.
+            </p>
+        </div>
+    </section>
+
+    <!-- Hero Image Section -->
+    <section class="hero-image">
+        <img src="her.webp" alt="Doctors">
+    </section>
+
+
+    <!-- ========================= -->
+<!-- Improving Lives Section  -->
+<!-- ========================= -->
+<section class="improving">
+    <div class="container center">
+        <h2>Improving lives locally<br>and nationally</h2>
+        <p>
+            Healthcare works best when people, systems, and ideas are
+            connected and we're committed to building those connections
+            wherever care is needed.
+        </p>
+
+        <div class="btn-group">
+            <a href="#" class="btn dark">Explore Services</a>
+            <a href="#" class="btn light">Explore Careers</a>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <h3>14M+</h3>
+                <span>Patients Annually</span>
+            </div>
+            <div class="divider"></div>
+            <div class="stat">
+                <h3>800+</h3>
+                <span>Practices</span>
+            </div>
+            <div class="divider"></div>
+            <div class="stat">
+                <h3>8,000+</h3>
+                <span>Clinicians</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ========================= -->
+<!-- Empowered Section        -->
+<!-- ========================= -->
+<section class="impact">
+    <div class="container center">
+        <span class="subtitle">United by Purpose</span>
+        <h2>Empowered to<br>Make an Impact</h2>
+        <p>
+            From our frontline leaders to our dedicated support teams, everyone
+            is encouraged to innovate, solve problems and help shape the way
+            we deliver patient care.
+        </p>
+
+        
+    </div>
+</section>
+
+
+<!-- ========================= -->
+<!-- Footer Section           -->
+<!-- ========================= -->
+<footer class="footer">
+    <div class="container footer-grid">
+
+        <div>
+            <h4>Healthcare Services</h4>
+            <ul>
+                <li>Anesthesiology</li>
+                <li>Critical Care</li>
+                <li>Emergency Medicine</li>
+                <li>Hospital Medicine</li>
+                <li>Neurology</li>
+                <li>Primary Care</li>
+                <li>Psychiatry</li>
+                <li>Radiology</li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Careers</h4>
+            <ul>
+                <li>Physicians</li>
+                <li>Resident Physicians</li>
+                <li>Advanced Providers</li>
+                <li>Non-Clinical</li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Who We Are</h4>
+            <ul>
+                <li>Physician Ownership</li>
+                <li>Community Impact</li>
+                <li>Innovation</li>
+                <li>Leadership</li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Healthcare Insights</h4>
+            <ul>
+                <li>News</li>
+                <li>Events</li>
+                <li>Browse Jobs</li>
+                <li>Contact Us</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 Vituity. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+
+<script id="Microsoft_Omnichannel_LCWidget" src="https://oc-cdn-ocprod.azureedge.net/livechatwidget/scripts/LiveChatBootstrapper.js" onerror="(function(el){el.parentNode.removeChild(el);var s=document.createElement('script');s.src='https://ocprodocprodnamgs.blob.core.windows.net/livechatwidget/scripts/LiveChatBootstrapper.js';s.setAttribute('id', 'Microsoft_Omnichannel_LCWidget');s.setAttribute('data-app-id', '83646591-7155-42e6-be20-56790818eb49');s.setAttribute('data-lcw-version', 'prod');s.setAttribute('data-org-id', '0d87e182-d796-ee11-be32-000d3a5d3719');s.setAttribute('data-org-url', 'https://m-0d87e182-d796-ee11-be32-000d3a5d3719.us.omnichannelengagementhub.com');s.setAttribute('data-enable-markdown','true'); document.body.appendChild(s);})(this);" data-app-id="83646591-7155-42e6-be20-56790818eb49" data-lcw-version="prod" data-org-id="0d87e182-d796-ee11-be32-000d3a5d3719" data-org-url="https://m-0d87e182-d796-ee11-be32-000d3a5d3719.us.omnichannelengagementhub.com" data-enable-markdown="true" async></script>
+</html>
